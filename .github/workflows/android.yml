@@ -1,0 +1,44 @@
+name: Android
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['app/**', 'gradle/**', '*.kts', 'gradle.properties', 'tools/**', '.github/workflows/android.yml']
+  pull_request:
+    paths: ['app/**', 'gradle/**', '*.kts', 'gradle.properties', 'tools/**']
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: sh tools/check-live.sh
+      - name: Android SDK
+        run: |
+          if [ ! -f "$ANDROID_HOME/platforms/android-37/android.jar" ]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37"
+          fi
+      - name: Build preview
+        run: |
+          ./gradlew :app:assembleDebug --console=plain
+          cp app/build/outputs/apk/debug/app-debug.apk MDeskV1-1.1.0-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MDeskV1-1.1.0-debug
+          path: MDeskV1-1.1.0-debug.apk
+          compression-level: 0
+          if-no-files-found: error
+      - run: ./gradlew :app:testDebugUnitTest :app:lintDebug --continue --console=plain
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: app/build/reports

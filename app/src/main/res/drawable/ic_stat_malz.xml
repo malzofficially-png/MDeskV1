@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar mark: MALZ chibi silhouette (hair, two eyes, scarf), white on transparent. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,1.8C6.8,1.8 2.6,5.8 2.6,11.2C2.6,14.6 4.3,17.5 7.1,19L16.9,19C19.7,17.5 21.4,14.6 21.4,11.2C21.4,5.8 17.2,1.8 12,1.8ZM9.1,10.8A1.15,1.45 0 1,0 9.1,13.7A1.15,1.45 0 1,0 9.1,10.8ZM14.9,10.8A1.15,1.45 0 1,0 14.9,13.7A1.15,1.45 0 1,0 14.9,10.8Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M6.5,19.6L17.5,19.6C18.6,19.6 19.4,20.4 19.4,21.5C19.4,22.6 18.6,23.4 17.5,23.4L6.5,23.4C5.4,23.4 4.6,22.6 4.6,21.5C4.6,20.4 5.4,19.6 6.5,19.6Z" />
+</vector>
