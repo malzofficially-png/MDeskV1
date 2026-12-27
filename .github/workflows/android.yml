@@ -13,24 +13,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
       - run: sh tools/check-live.sh
       - name: Android SDK
         run: |
-          if [ ! -f "$ANDROID_HOME/platforms/android-37/android.jar" ]; then
-            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37"
-          fi
+          ls "$ANDROID_HOME/platforms"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --list | grep -E '^ *platforms;android-3[6-9]' || true
+          ./gradlew --version
       - name: Build preview
         run: |
           ./gradlew :app:assembleDebug --console=plain
           cp app/build/outputs/apk/debug/app-debug.apk MDeskV1-1.1.0-debug.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: MDeskV1-1.1.0-debug
           path: MDeskV1-1.1.0-debug.apk
@@ -38,7 +38,7 @@ jobs:
           if-no-files-found: error
       - run: ./gradlew :app:testDebugUnitTest :app:lintDebug --continue --console=plain
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: reports
           path: app/build/reports
