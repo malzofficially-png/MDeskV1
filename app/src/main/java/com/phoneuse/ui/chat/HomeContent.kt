@@ -107,6 +107,7 @@ fun HomeContent(
     }
     BoxWithConstraints(modifier) {
         val wide = maxWidth >= WIDE_HOME
+        val compact = maxWidth < 350.dp || LocalDensity.current.fontScale > 1.25f
         Column(
             Modifier
                 .fillMaxSize()
@@ -114,7 +115,6 @@ fun HomeContent(
                 .padding(start = 16.dp, end = 16.dp, top = 6.dp, bottom = 16.dp),
             verticalArrangement = Arrangement.spacedBy(if (wide) 18.dp else 22.dp),
         ) {
-            val compact = maxWidth < 350.dp || LocalDensity.current.fontScale > 1.25f
             var preview by rememberSaveable { mutableIntStateOf(0) }
             val faces = remember { AvatarReaction.entries.distinctBy { it.asset } }
             val greeting = when (java.time.Instant.ofEpochMilli(now).atZone(zone).hour) {
