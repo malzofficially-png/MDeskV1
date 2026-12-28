@@ -68,3 +68,11 @@ APK lokal muncul di `app/build/outputs/apk/debug/app-debug.apk`. Cek hasil build
 [Kontribusi](CONTRIBUTING.md) · [Kode Android](app/src/main/java/com/phoneuse) · [Aset dan tema](docs/BRAND.md) · [Logo MDeskV1 SVG](docs/brand/mdesk.svg) · [Versi monokrom](docs/brand/mdesk-mono.svg)
 
 Dikembangkan dari [OpenPhoneUse](https://github.com/joungminsung/openphoneuse) oleh joungminsung. Kode proyek menggunakan [lisensi MIT](LICENSE). Ikon penyedia berasal dari [Lobe Icons](https://github.com/lobehub/lobe-icons) dengan [lisensi terpisah](docs/providers/LICENSE). Merek tetap milik pemiliknya masing-masing. Proyek komunitas ini tidak mewakili penyedia AI.
+
+## Download APK
+
+**[Unduh MDeskV1 1.1.0 untuk Android 11+ · 35,74 MiB](https://github.com/malzofficially-png/MDeskV1/releases/download/v1.1.0-preview.1/MDeskV1-1.1.0-debug.apk)**
+
+Versi prarilis ini memakai tanda tangan debug. [Build, unit test, dan lint](https://github.com/malzofficially-png/MDeskV1/actions/runs/52132657182) lulus. Pengujian di perangkat fisik belum dilakukan.
+
+[Source ZIP 1.1.0](https://github.com/malzofficially-png/MDeskV1/releases/download/v1.1.0-preview.1/MDeskV1-Source.zip) · [APK awal 1.0.0](https://github.com/malzofficially-png/MDeskV1/releases/download/v1.1.0-preview.1/MDeskV1.apk) · [Panduan penggunaan](docs/GUIDE.md) · [Cek SHA-256 di Assets](https://github.com/malzofficially-png/MDeskV1/releases/tag/v1.1.0-preview.1)
