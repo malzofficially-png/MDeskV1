@@ -7,7 +7,9 @@
   <a href="docs/BRAND.md"><b>Logo & aset</b></a>
 </p>
 
-# MDeskV1
+# MDeskV1 · Asisten AI Android dari MALZ
+
+**English quick start** — MDeskV1 is an Android 11+ AI assistant with text chat, live voice input and 16 expressions. Check the [preview release](https://github.com/malzofficially-png/MDeskV1/releases/tag/v1.1.0-preview.1) for the exact build. Connect your own model provider and try text chat first. Live speech recognition supports Malay, Indonesian and English. Review microphone and accessibility permissions before enabling them. Provider fees may apply.
 
 MDeskV1 adalah asisten AI untuk **Android 11 ke atas**. Ketik pertanyaan, bicara dengan MALZ Live, atau minta bantuan untuk tugas di ponsel. Kamu memilih model dan akun yang digunakan. Aplikasi ini tidak menyertakan kunci API atau kredit layanan.
 
@@ -76,3 +78,7 @@ Dikembangkan dari [OpenPhoneUse](https://github.com/joungminsung/openphoneuse) o
 Versi prarilis ini memakai tanda tangan debug. [Build, unit test, dan lint](https://github.com/malzofficially-png/MDeskV1/actions/runs/52132657182) lulus. Pengujian di perangkat fisik belum dilakukan.
 
 [Source ZIP 1.1.0](https://github.com/malzofficially-png/MDeskV1/releases/download/v1.1.0-preview.1/MDeskV1-Source.zip) · [APK awal 1.0.0](https://github.com/malzofficially-png/MDeskV1/releases/download/v1.1.0-preview.1/MDeskV1.apk) · [Panduan penggunaan](docs/GUIDE.md) · [Cek SHA-256 di Assets](https://github.com/malzofficially-png/MDeskV1/releases/tag/v1.1.0-preview.1)
+
+---
+
+[MALZ OFFICIAL](https://github.com/malzofficially-png) · [Laporkan masalah](https://github.com/malzofficially-png/MDeskV1/issues) · [Proyek lain](https://github.com/malzofficially-png?tab=repositories)
